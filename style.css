@@ -264,6 +264,16 @@ figure img {
   background: var(--panel);
 }
 
+.figure-narrow a {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.figure-narrow img {
+  width: auto;
+  max-width: 100%;
+}
+
 figcaption {
   margin-top: 8px;
   color: var(--muted);

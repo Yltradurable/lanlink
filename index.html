@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f1115">
   <title>LanLink — виртуальная локальная сеть для игр</title>
-  <meta name="description" content="LanLink — виртуальная локальная сеть для игры с друзьями через интернет. Создайте комнату, передайте код-приглашение и играйте по локальной сети без настройки роутера. Версия 1.1.0.">
+  <meta name="description" content="LanLink — виртуальная локальная сеть для игры с друзьями через интернет. Создайте комнату, передайте код-приглашение и играйте по локальной сети без настройки роутера. Версия 1.2.0.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -38,12 +38,12 @@
     <section class="hero">
       <div class="hero-head">
         <h1 data-site="name">LanLink</h1>
-        <span class="ver">v<span data-site="version">1.1.0</span></span>
+        <span class="ver">v<span data-site="version">1.2.0</span></span>
       </div>
       <p class="lead">Виртуальная локальная сеть для игры с друзьями через интернет. Создайте комнату на своём ПК, отправьте другу код-приглашение — и игра увидит вас в одной локальной сети, как будто вы подключены к общему роутеру.</p>
-      <p class="meta">Windows 10/11 · <span data-site="file">lanlink-1.1.0.zip</span> · <span data-site="size">34,2 МБ</span> · версия <span data-site="version">1.1.0</span></p>
+      <p class="meta">Windows 10/11 · <span data-site="file">LanLink-Setup-1.2.0.exe</span> · <span data-site="size">34,1 МБ</span> · версия <span data-site="version">1.2.0</span></p>
       <div class="hero-actions">
-        <a class="btn" href="lanlink-1.1.0.zip" download="lanlink-1.1.0.zip" data-download>Скачать</a>
+        <a class="btn" href="LanLink-Setup-1.2.0.exe" download="LanLink-Setup-1.2.0.exe" data-download>Скачать</a>
         <a class="text-link" href="#changelog">Что нового</a>
       </div>
     </section>
@@ -55,6 +55,12 @@
           <img src="images/screenshot-start.png" alt="Главное окно LanLink: создание сети и присоединение по коду" width="1320" height="900" decoding="async">
         </a>
         <figcaption>Главное окно: создать сеть или присоединиться по коду-приглашению.</figcaption>
+      </figure>
+      <figure class="figure-narrow">
+        <a href="images/screenshot-installer.png" target="_blank" rel="noopener">
+          <img src="images/screenshot-installer.png" alt="Окно установщика LanLink: выбор папки и галочки ярлыков" width="546" height="401" decoding="async">
+        </a>
+        <figcaption>Установщик: папка установки, ярлык в «Пуск» (программа находится поиском Windows), ярлык на рабочем столе и запуск после установки.</figcaption>
       </figure>
       <figure>
         <a href="images/screenshot-invite.png" target="_blank" rel="noopener">
@@ -90,8 +96,8 @@
           Никаких аккаунтов, почты и подписок: ключи создаются прямо на компьютере.
         </li>
         <li>
-          <strong>Один файл — и всё</strong>
-          Node.js и что-либо ещё устанавливать не нужно: ядро и интерфейс уже внутри LanLink.exe.
+          <strong>Установка в пару кликов</strong>
+          Один установщик: выбрали папку, отметили галочки — и готово. Node.js и права администратора не нужны.
         </li>
         <li>
           <strong>Полезные мелочи</strong>
@@ -103,9 +109,9 @@
     <section id="how" class="section">
       <h2>Как пользоваться</h2>
       <ol class="steps">
-        <li><strong>Скачайте архив и распакуйте его</strong> в любую папку, например <code>C:\LanLink</code>.</li>
-        <li><strong>Запустите <code>LanLink.exe</code></strong> — откроется окно приложения. Node.js и что-то ещё ставить не нужно. При первом запуске нажмите «Установить WireGuard» и подтвердите запрос администратора.</li>
-        <li><strong>Создайте сеть</strong> и отправьте другу код из кнопки «Пригласить». Другу достаточно распаковать тот же архив, запустить <code>LanLink.exe</code> и вставить код в «Присоединиться по коду» — затем оба нажимают «Подключиться».</li>
+        <li><strong>Скачайте установщик и запустите его.</strong> Если Windows покажет предупреждение SmartScreen, нажмите «Подробнее» → «Выполнить в любом случае».</li>
+        <li><strong>Выберите папку установки</strong> (или оставьте предложенную) и отметьте галочки: ярлык в меню «Пуск» — чтобы программа находилась поиском Windows по названию, ярлык на рабочем столе и запуск после установки — по желанию. Нажмите «Установить».</li>
+        <li><strong>Запустите LanLink из «Пуска».</strong> При первом запуске нажмите «Установить WireGuard» и подтвердите запрос администратора, затем «Создать сеть» и отправьте другу код из кнопки «Пригласить». Другу нужен тот же установщик: вставить код в «Присоединиться по коду» — и оба нажимают «Подключиться».</li>
         <li><strong>Играйте по локальной сети:</strong> проверьте пинг на карточке друга, скопируйте его IP (10.77.x.x) и введите в игре при подключении по IP или в LAN-режиме.</li>
       </ol>
     </section>
@@ -114,12 +120,12 @@
       <h2>Скачать</h2>
       <div class="download-box">
         <div class="file-line">
-          <span class="file-name" data-site="file">lanlink-1.1.0.zip</span>
-          <span class="file-meta"><span data-site="size">34,2 МБ</span> · версия <span data-site="version">1.1.0</span> · Windows 10/11</span>
+          <span class="file-name" data-site="file">LanLink-Setup-1.2.0.exe</span>
+          <span class="file-meta"><span data-site="size">34,1 МБ</span> · версия <span data-site="version">1.2.0</span> · Windows 10/11</span>
         </div>
-        <a class="btn" href="lanlink-1.1.0.zip" download="lanlink-1.1.0.zip" data-download>Скачать архив</a>
+        <a class="btn" href="LanLink-Setup-1.2.0.exe" download="LanLink-Setup-1.2.0.exe" data-download>Скачать установщик</a>
       </div>
-      <p>Внутри архива — папка <code>lanlink</code> с готовым <code>LanLink.exe</code> (плюс исходники). Распакуйте архив в удобное место и запустите <code>LanLink.exe</code> — откроется окно приложения. Node.js устанавливать не нужно. Если Windows покажет предупреждение SmartScreen, нажмите «Подробнее» и «Выполнить в любом случае»: файл без цифровой подписи, потому что собран без сертификата.</p>
+      <p>Запустите скачанный файл: выберите папку установки, отметьте нужные галочки и нажмите «Установить». Установщик распакует <code>LanLink.exe</code> в выбранную папку, создаст ярлык в «Пуск» (программа будет находиться поиском Windows по названию), при желании — ярлык на рабочем столе, и добавит запись «LanLink» в «Параметры → Приложения → Установленные приложения», откуда программу можно удалить. Установка идёт в профиль пользователя — права администратора не нужны. Если Windows покажет предупреждение SmartScreen, нажмите «Подробнее» и «Выполнить в любом случае»: установщик без цифровой подписи, потому что собран без сертификата.</p>
 
       <h3>Что нужно</h3>
       <ul class="req">
@@ -140,7 +146,7 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span data-site="footer">LanLink 1.1.0 · 2026</span>
+      <span data-site="footer">LanLink 1.2.0 · 2026</span>
     </div>
   </footer>
 
