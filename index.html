@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1115">
+  <title>LanLink — виртуальная локальная сеть для игр</title>
+  <meta name="description" content="LanLink — виртуальная локальная сеть для игры с друзьями через интернет. Создайте комнату, передайте код-приглашение и играйте по локальной сети без настройки роутера. Версия 1.0.0.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./" aria-label="LanLink — на главную">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="7" fill="#15181d" stroke="#262b33"/>
+          <path d="M9 10.5 23 10.5 M9 10.5 16 22 M23 10.5 16 22" fill="none" stroke="#4a8ecb" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="9" cy="10.5" r="2.6" fill="#e3e6ea"/>
+          <circle cx="23" cy="10.5" r="2.6" fill="#e3e6ea"/>
+          <circle cx="16" cy="22" r="2.6" fill="#4a8ecb"/>
+        </svg>
+        <span data-site="name">LanLink</span>
+      </a>
+      <nav class="nav" aria-label="Разделы страницы">
+        <a href="#screens">Скриншоты</a>
+        <a href="#features">Возможности</a>
+        <a href="#how">Как пользоваться</a>
+        <a href="#download">Скачать</a>
+        <a href="#changelog">Обновления</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div class="hero-head">
+        <h1 data-site="name">LanLink</h1>
+        <span class="ver">v<span data-site="version">1.0.0</span></span>
+      </div>
+      <p class="lead">Виртуальная локальная сеть для игры с друзьями через интернет. Создайте комнату на своём ПК, отправьте другу код-приглашение — и игра увидит вас в одной локальной сети, как будто вы подключены к общему роутеру.</p>
+      <p class="meta">Windows 10/11 · <span data-site="file">lanlink-1.0.0.zip</span> · <span data-site="size">64 КБ</span> · версия <span data-site="version">1.0.0</span></p>
+      <div class="hero-actions">
+        <a class="btn" href="lanlink-1.0.0.zip" download="lanlink-1.0.0.zip" data-download>Скачать</a>
+        <a class="text-link" href="#changelog">Что нового</a>
+      </div>
+    </section>
+
+    <section id="screens" class="section">
+      <h2>Скриншоты</h2>
+      <figure>
+        <a href="images/screenshot-start.png" target="_blank" rel="noopener">
+          <img src="images/screenshot-start.png" alt="Главное окно LanLink: создание сети и присоединение по коду" width="1320" height="900" decoding="async">
+        </a>
+        <figcaption>Главное окно: создать сеть или присоединиться по коду-приглашению.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshot-invite.png" target="_blank" rel="noopener">
+          <img src="images/screenshot-invite.png" alt="Окно приглашения: код-приглашение для друга" width="1320" height="900" decoding="async">
+        </a>
+        <figcaption>Создание сети и приглашение: хост отправляет другу код, гость вставляет его у себя.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/screenshot-room.png" target="_blank" rel="noopener">
+          <img src="images/screenshot-room.png" alt="Комната LanLink: список подключённых участников, пинг и чат" width="1320" height="900" decoding="async">
+        </a>
+        <figcaption>Комната: подключённые друзья, их адреса 10.77.x.x, пинг и общий чат.</figcaption>
+      </figure>
+    </section>
+
+    <section id="features" class="section">
+      <h2>Возможности</h2>
+      <ul class="features">
+        <li>
+          <strong>Вход по коду-приглашению</strong>
+          Имя сети задаёте сами, а код-приглашение работает как пароль: без него в комнату не попасть.
+        </li>
+        <li>
+          <strong>Работает поверх обычного интернета</strong>
+          Не нужно быть в одной Wi-Fi сети: главное, чтобы у всех участников был интернет.
+        </li>
+        <li>
+          <strong>Низкая задержка</strong>
+          Трафик идёт напрямую между компьютерами через туннель WireGuard, без промежуточных серверов.
+        </li>
+        <li>
+          <strong>Без регистрации</strong>
+          Никаких аккаунтов, почты и подписок: ключи создаются прямо на компьютере.
+        </li>
+        <li>
+          <strong>Постоянный IP для игры</strong>
+          У каждого участника адрес вида 10.77.x.x — его вводят в игре в режиме локальной сети или «Connect by IP».
+        </li>
+        <li>
+          <strong>Полезные мелочи</strong>
+          Пинг-тест и потери пакетов, чат комнаты, профили игр и диагностика NAT.
+        </li>
+      </ul>
+    </section>
+
+    <section id="how" class="section">
+      <h2>Как пользоваться</h2>
+      <ol class="steps">
+        <li><strong>Скачайте и распакуйте архив</strong> в любую папку, например <code>C:\LanLink</code>.</li>
+        <li><strong>Запустите <code>start.vbs</code></strong> (или <code>start.bat</code>, если нужен видимый журнал). Для работы нужен Node.js — если его нет, поставьте LTS-версию с <a href="https://nodejs.org/ru" rel="noopener" target="_blank">nodejs.org</a>. WireGuard приложение установит само: нажмите «Установить WireGuard» и подтвердите запрос администратора.</li>
+        <li><strong>Создайте сеть</strong> и отправьте другу код из кнопки «Пригласить». Друг скачивает тот же архив, запускает его, вставляет код в «Присоединиться по коду» — и оба нажимают «Подключиться».</li>
+        <li><strong>Играйте по локальной сети:</strong> проверьте пинг на карточке друга, скопируйте его IP (10.77.x.x) и введите в игре при подключении по IP или в LAN-режиме.</li>
+      </ol>
+    </section>
+
+    <section id="download" class="section">
+      <h2>Скачать</h2>
+      <div class="download-box">
+        <div class="file-line">
+          <span class="file-name" data-site="file">lanlink-1.0.0.zip</span>
+          <span class="file-meta"><span data-site="size">64 КБ</span> · версия <span data-site="version">1.0.0</span> · Windows 10/11</span>
+        </div>
+        <a class="btn" href="lanlink-1.0.0.zip" download="lanlink-1.0.0.zip" data-download>Скачать архив</a>
+      </div>
+      <p>Распакуйте архив в отдельную папку и запустите <code>start.vbs</code> — откроется окно приложения. Если Windows покажет предупреждение SmartScreen, нажмите «Подробнее» и «Выполнить в любом случае»: файл без цифровой подписи, потому что собран без сертификата.</p>
+
+      <h3>Что нужно</h3>
+      <ul class="req">
+        <li>Windows 10/11 (64-бит).</li>
+        <li>Node.js 20 или новее — если ещё не установлен, скачайте LTS с nodejs.org.</li>
+        <li>WireGuard — ставится из приложения одной кнопкой, понадобится подтвердить запрос администратора.</li>
+        <li>Интернет на обоих компьютерах. Если у обоих участников симметричный NAT, прямое соединение может не установиться — приложение покажет это в диагностике; тогда поможет проброс UDP-порта 51820 на роутере.</li>
+      </ul>
+    </section>
+
+    <section id="changelog" class="section">
+      <h2>История обновлений</h2>
+      <div id="changelog-list" class="changelog">
+        <noscript><p>Для показа истории обновлений включите JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span data-site="footer">LanLink 1.0.0 · 2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
